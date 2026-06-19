@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Le Duc Khanh 👋
 
-<!--
-**DukKhanh/DukKhanh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mobile Developer
 
-Here are some ideas to get you started:
+🎓 Information Technology Student at Posts and Telecommunications Institute of Technology (PTIT)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 Interested in Mobile Development, Android Development, React Native, and Backend Development.
+
+---
+
+## 🚀 Technologies & Tools
+
+- Java
+- Android SDK
+- XML
+- React Native
+- TypeScript
+- Node.js
+- Express.js
+- PostgreSQL
+- Prisma ORM
+- Git & GitHub
+- Android Studio
+- VS Code
+- Postman
+- Docker
+
+---
+
+## 📌 Featured Projects
+
+### CRM Connect Mobile Application
+Mobile CRM application for customer and task management built with React Native and Node.js.
+
+### LingoSwap Mobile Application
+Android application for language learning and translation using Java, XML, and Retrofit.
+
+### CV Website
+Personal portfolio website showcasing skills, education, and projects.
+
+---
+
+## 📫 Contact
+
+- Email: leduckhanh280804@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ldk288
