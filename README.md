@@ -1,10 +1,10 @@
 # Hi, I'm Le Duc Khanh 👋
 
-## Software Engineering Student | Full-stack Developer
+## Software Engineering Student 
 
 🎓 Information Technology Student at Posts and Telecommunications Institute of Technology (PTIT)
 
-💻 Passionate about software engineering, full-stack development, and building scalable web applications and backend services.
+💻 Passionate about software engineering, full-stack development, and building scalable web/mobile applications and backend services.
 
 ---
 
